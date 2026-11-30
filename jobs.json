@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-29 15:08 UTC",
- "count": 41,
+ "generated": "2026-11-30 18:28 UTC",
+ "count": 42,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (44)",
-  "SuccessFactors": "ok (86)",
+  "Indeed": "ok (39)",
+  "SuccessFactors": "ok (96)",
   "Company feeds": "ok (5)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
-  "SSAB": "ok (100)",
+  "SSAB": "ok (98)",
   "Calderys (Imerys)": "ok (93)"
  },
  "jobs": [
@@ -878,6 +878,44 @@
    "french": false,
    "id": "3c406309a1e5",
    "firstSeen": "2026-10-21"
+  },
+  {
+   "t": "AI Solutions Engineer (all genders)",
+   "co": "RHI Magnesita",
+   "loc": "Wien, AT, 1120",
+   "country": "AT",
+   "url": "https://careers.rhimagnesita.com/talentcommunity/apply/1378775757/?locale=en_US",
+   "posted": "2026-11-30",
+   "source": "Career page",
+   "fit": 85,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Refractories",
+     1
+    ],
+    [
+     "Quality engineering",
+     1
+    ],
+    [
+     "Production",
+     1
+    ],
+    [
+     "Senior / management / executive (off-target)",
+     0
+    ]
+   ],
+   "cat": "Quality",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "2dea9566ba10",
+   "firstSeen": "2026-11-30"
   },
   {
    "t": "Wissenschaftliche*r Mitarbeiter*in (m, w, d) Gießereitechnik",
