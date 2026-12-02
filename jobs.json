@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-30 18:28 UTC",
- "count": 42,
+ "generated": "2026-12-02 01:20 UTC",
+ "count": 40,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (39)",
-  "SuccessFactors": "ok (96)",
-  "Company feeds": "ok (5)",
+  "Indeed": "ok (37)",
+  "SuccessFactors": "ok (89)",
+  "Company feeds": "ok (4)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
-  "SSAB": "ok (98)",
-  "Calderys (Imerys)": "ok (93)"
+  "SSAB": "ok (95)",
+  "Calderys (Imerys)": "ok (94)"
  },
  "jobs": [
   {
@@ -542,44 +542,6 @@
    "french": false,
    "id": "f9fb20004225",
    "firstSeen": "2026-10-24"
-  },
-  {
-   "t": "Prozessingenieur:in EMSR",
-   "co": "voestalpine",
-   "loc": "Linz",
-   "country": "AT",
-   "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=21899",
-   "posted": "2026-10-15",
-   "source": "Indeed",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Process engineering",
-     1
-    ],
-    [
-     "Iron / blast furnace",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Development",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "d36bea59e6e1",
-   "firstSeen": "2026-10-16"
   },
   {
    "t": "Ingenieur Produktoptimierung (w/m/d)",
@@ -1510,42 +1472,6 @@
    "french": false,
    "id": "af75b50e1f5f",
    "firstSeen": "2026-11-19"
-  },
-  {
-   "t": "Betriebsingenieur mit VEFK (m/w/d)",
-   "co": "Azr",
-   "loc": "Berlin",
-   "country": "DE",
-   "url": "http://de.indeed.com/job/betriebsingenieur-mit-vefk-mwd-9f1f3a68f557777f",
-   "posted": "2026-10-16",
-   "source": "Indeed",
-   "fit": 16,
-   "tags": [
-    [
-     "Casting / foundry",
-     1
-    ],
-    [
-     "Production",
-     1
-    ],
-    [
-     "English-speaking role",
-     1
-    ],
-    [
-     "Internship / apprenticeship / student role (off-target)",
-     0
-    ]
-   ],
-   "cat": "Process",
-   "note": [
-    "Asks for fluent German"
-   ],
-   "offtype": false,
-   "french": false,
-   "id": "1322f5a82a15",
-   "firstSeen": "2026-10-17"
   }
  ]
 }
