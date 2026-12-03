@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-02 01:20 UTC",
- "count": 40,
+ "generated": "2026-12-03 06:20 UTC",
+ "count": 42,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (37)",
-  "SuccessFactors": "ok (89)",
-  "Company feeds": "ok (4)",
+  "Indeed": "ok (29)",
+  "SuccessFactors": "ok (66)",
+  "Company feeds": "ok (2)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
-  "SSAB": "ok (95)",
+  "SSAB": "ok (100)",
   "Calderys (Imerys)": "ok (94)"
  },
  "jobs": [
@@ -48,6 +48,82 @@
    "french": false,
    "id": "8552e8566a6a",
    "firstSeen": "2026-11-20"
+  },
+  {
+   "t": "Ingenieur:in Feuerfest (m/w/d)",
+   "co": "thyssenkrupp",
+   "loc": "Duisburg",
+   "country": "DE",
+   "url": "https://steeleurope.wd3.myworkdayjobs.com/Job_Board/job/Hamborn/Ingenieur-in-Feuerfest--m-w-d-_JR0000014170-1",
+   "posted": "2026-12-02",
+   "source": "Indeed",
+   "fit": 100,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Metallurgy",
+     1
+    ],
+    [
+     "Refractories",
+     1
+    ],
+    [
+     "Materials",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "af455c5094f2",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "t": "Junior Metallurgical Engineer, Stainless Steel Operations",
+   "co": "RHI Magnesita",
+   "loc": "",
+   "country": "",
+   "url": "https://careers.rhimagnesita.com/talentcommunity/apply/1379124357/?locale=en_US",
+   "posted": "2026-12-02",
+   "source": "Career page",
+   "fit": 100,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Metallurgy",
+     1
+    ],
+    [
+     "Refractories",
+     1
+    ],
+    [
+     "Materials",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "04da880b5099",
+   "firstSeen": "2026-12-03"
   },
   {
    "t": "Betriebsingenieur / Ingenieur Verfahrenstechnik  Stahlwerk (w/m/d)",
@@ -162,44 +238,6 @@
    "french": false,
    "id": "989e08329eca",
    "firstSeen": "2026-11-14"
-  },
-  {
-   "t": "Ingenieur:in Feuerfest (m/w/d)",
-   "co": "thyssenkrupp",
-   "loc": "Duisburg",
-   "country": "DE",
-   "url": "https://steeleurope.wd3.myworkdayjobs.com/Job_Board/job/Hamborn/Ingenieur-in-Feuerfest--m-w-d-_JR0000014170-1",
-   "posted": "2026-11-18",
-   "source": "Indeed",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Refractories",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "af455c5094f2",
-   "firstSeen": "2026-11-25"
   },
   {
    "t": "Research Engineer (Londonderry, NH)",
@@ -1302,6 +1340,28 @@
    "french": false,
    "id": "f29e579e8416",
    "firstSeen": "2026-11-19"
+  },
+  {
+   "t": "Miljöingenjör",
+   "co": "SSAB",
+   "loc": "Borlänge, Sweden",
+   "country": "SE",
+   "url": "https://iaacwm.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/SSAB/job/3608",
+   "posted": "2026-12-02",
+   "source": "Career page",
+   "fit": 48,
+   "tags": [
+    [
+     "Other",
+     1
+    ]
+   ],
+   "cat": "Other",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "f274b178c0af",
+   "firstSeen": "2026-12-03"
   },
   {
    "t": "Laboratorieingenjör",
