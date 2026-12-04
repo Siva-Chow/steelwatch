@@ -1,61 +1,23 @@
 {
- "generated": "2026-12-03 06:20 UTC",
- "count": 42,
+ "generated": "2026-12-04 14:22 UTC",
+ "count": 44,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (29)",
-  "SuccessFactors": "ok (66)",
-  "Company feeds": "ok (2)",
+  "Indeed": "ok (26)",
+  "SuccessFactors": "ok (90)",
+  "Company feeds": "ok (1)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
   "Calderys (Imerys)": "ok (94)"
  },
  "jobs": [
   {
-   "t": "Masterarbeit zur Optimierung der freien Öffnungsrate von Gießpfannen im Stahlwerk",
-   "co": "GMH Gruppe",
-   "loc": "Bous",
-   "country": "DE",
-   "url": "https://jobs.gmh-gruppe.de/de/jobs/931/masterarbeit-zur-optimierung-der-freien-offnungsrate-von-giepfannen-im-stahlwerk",
-   "posted": "2026-11-19",
-   "source": "Indeed",
-   "fit": 100,
-   "tags": [
-    [
-     "Continuous casting",
-     1
-    ],
-    [
-     "Secondary metallurgy / ladle",
-     1
-    ],
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Internship / apprenticeship / student role (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": true,
-   "french": false,
-   "id": "8552e8566a6a",
-   "firstSeen": "2026-11-20"
-  },
-  {
    "t": "Ingenieur:in Feuerfest (m/w/d)",
    "co": "thyssenkrupp",
    "loc": "Duisburg",
    "country": "DE",
    "url": "https://steeleurope.wd3.myworkdayjobs.com/Job_Board/job/Hamborn/Ingenieur-in-Feuerfest--m-w-d-_JR0000014170-1",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "source": "Indeed",
    "fit": 100,
    "tags": [
@@ -124,6 +86,44 @@
    "french": false,
    "id": "04da880b5099",
    "firstSeen": "2026-12-03"
+  },
+  {
+   "t": "Masterarbeit zur Optimierung der freien Öffnungsrate von Gießpfannen im Stahlwerk",
+   "co": "GMH Gruppe",
+   "loc": "Bous",
+   "country": "DE",
+   "url": "https://jobs.gmh-gruppe.de/de/jobs/931/masterarbeit-zur-optimierung-der-freien-offnungsrate-von-giepfannen-im-stahlwerk",
+   "posted": "2026-11-19",
+   "source": "Indeed",
+   "fit": 100,
+   "tags": [
+    [
+     "Continuous casting",
+     1
+    ],
+    [
+     "Secondary metallurgy / ladle",
+     1
+    ],
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Metallurgy",
+     1
+    ],
+    [
+     "Internship / apprenticeship / student role (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": true,
+   "french": false,
+   "id": "8552e8566a6a",
+   "firstSeen": "2026-11-20"
   },
   {
    "t": "Betriebsingenieur / Ingenieur Verfahrenstechnik  Stahlwerk (w/m/d)",
@@ -1108,44 +1108,6 @@
    "firstSeen": "2026-11-12"
   },
   {
-   "t": "Mitarbeiter:in Forschung & Entwicklung Lagertechnik",
-   "co": "voestalpine",
-   "loc": "Krems an der Donau",
-   "country": "AT",
-   "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=22160",
-   "posted": "2026-11-24",
-   "source": "Indeed",
-   "fit": 73,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Quality engineering",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "356e359458fb",
-   "firstSeen": "2026-11-24"
-  },
-  {
    "t": "Quality Engineer / Qualitätsingenieur:in",
    "co": "ASML Deutschland",
    "loc": "Berlin",
@@ -1222,6 +1184,44 @@
    "french": false,
    "id": "1d13593b5bc4",
    "firstSeen": "2026-11-13"
+  },
+  {
+   "t": "Mitarbeiter:in Forschung & Entwicklung Lagertechnik",
+   "co": "voestalpine",
+   "loc": "Krems an der Donau",
+   "country": "AT",
+   "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=22160",
+   "posted": "2026-11-24",
+   "source": "Indeed",
+   "fit": 64,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Materials",
+     1
+    ],
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Mechanical engineering base",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "356e359458fb",
+   "firstSeen": "2026-11-24"
   },
   {
    "t": "Entwicklungsingenieur / R&D Engineer (m/w/d) - Fluid Connectors",
@@ -1408,6 +1408,44 @@
    "firstSeen": "2026-11-16"
   },
   {
+   "t": "Qualitätsingenieur (m/w/d)",
+   "co": "Collins Aerospace",
+   "loc": "Lübeck",
+   "country": "DE",
+   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T140417Z%26rx_vp%3Dcpc",
+   "posted": "2026-12-03",
+   "source": "Indeed",
+   "fit": 43,
+   "tags": [
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Quality engineering",
+     1
+    ],
+    [
+     "Production",
+     1
+    ],
+    [
+     "English-speaking role",
+     1
+    ],
+    [
+     "Internship / apprenticeship / student role (off-target)",
+     0
+    ]
+   ],
+   "cat": "Development",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "ffb22ec37e18",
+   "firstSeen": "2026-12-04"
+  },
+  {
    "t": "Skiftesgående processoperatör Råjärn (vikariat)",
    "co": "SSAB",
    "loc": "Luleå, Sweden",
@@ -1428,6 +1466,42 @@
    "french": false,
    "id": "49186a7c4935",
    "firstSeen": "2026-11-19"
+  },
+  {
+   "t": "Qualitätsingenieur (m/w/d) - Kundenreklamationen",
+   "co": "Liebherr Group",
+   "loc": "Deggendorf",
+   "country": "DE",
+   "url": "https://careers.liebherr.com/job/Deggendorf-Qualit%C3%A4tsingenieur-%28mwd%29-Kundenreklamationen/1463274233/?feedId=335501",
+   "posted": "2026-12-04",
+   "source": "Indeed",
+   "fit": 36,
+   "tags": [
+    [
+     "Quality engineering",
+     1
+    ],
+    [
+     "Production",
+     1
+    ],
+    [
+     "English-speaking role",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Quality",
+   "note": [
+    "Asks for fluent German"
+   ],
+   "offtype": false,
+   "french": false,
+   "id": "7a48feb9f3ef",
+   "firstSeen": "2026-12-04"
   },
   {
    "t": "Projektingenieur (m/w/d)",
@@ -1473,7 +1547,7 @@
    "loc": "Calvert, AL, US",
    "country": "AL",
    "url": "https://careers.outokumpu.com/talentcommunity/apply/1384202633/?locale=en_US",
-   "posted": "2026-11-04",
+   "posted": "2026-12-03",
    "source": "Career page",
    "fit": 32,
    "tags": [
