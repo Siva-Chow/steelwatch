@@ -1,16 +1,54 @@
 {
- "generated": "2026-12-04 14:22 UTC",
+ "generated": "2026-12-05 15:14 UTC",
  "count": 44,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (26)",
-  "SuccessFactors": "ok (90)",
+  "Indeed": "ok (28)",
+  "SuccessFactors": "ok (62)",
   "Company feeds": "ok (1)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
   "Calderys (Imerys)": "ok (94)"
  },
  "jobs": [
+  {
+   "t": "(Junior) Prozessingenieur Schmelzerei / Gießerei (m/w/d)",
+   "co": "",
+   "loc": "Schwerte",
+   "country": "DE",
+   "url": "https://www.beinbauer-group.de/stellenangebot/junior-prozessingenieur-schmelzerei-giesserei-m-w-d-00006_000011/",
+   "posted": "2026-12-03",
+   "source": "Indeed",
+   "fit": 100,
+   "tags": [
+    [
+     "Metallurgy",
+     1
+    ],
+    [
+     "Materials",
+     1
+    ],
+    [
+     "Process engineering",
+     1
+    ],
+    [
+     "Casting / foundry",
+     1
+    ],
+    [
+     "Non-engineering / worker / admin (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "76761040b7b8",
+   "firstSeen": "2026-12-05"
+  },
   {
    "t": "Ingenieur:in Feuerfest (m/w/d)",
    "co": "thyssenkrupp",
@@ -582,44 +620,6 @@
    "firstSeen": "2026-10-24"
   },
   {
-   "t": "Ingenieur Produktoptimierung (w/m/d)",
-   "co": "Salzgitter Konzern",
-   "loc": "Peine, Germany",
-   "country": "",
-   "url": "https://jobs.salzgitter-ag.com/alle/job/Peine-Ingenieur-Produktoptimierung-%28wmd%29-NI/1449336833/",
-   "posted": "2026-10-20",
-   "source": "Career page",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Process engineering",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "d35f4c32858e",
-   "firstSeen": "2026-10-20"
-  },
-  {
    "t": "Junior Verfahrens-/Prozessingenieur (m/w/d) / Bereich Prozesstechnik",
    "co": "AUMUND Fördertechnik GmbH",
    "loc": "Rheinberg",
@@ -1186,6 +1186,44 @@
    "firstSeen": "2026-11-13"
   },
   {
+   "t": "Qualitätsingenieur (m/w/d)",
+   "co": "Collins Aerospace",
+   "loc": "Lübeck",
+   "country": "DE",
+   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T140405Z%26rx_vp%3Dcpc",
+   "posted": "2026-12-03",
+   "source": "Indeed",
+   "fit": 65,
+   "tags": [
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Quality engineering",
+     1
+    ],
+    [
+     "Production",
+     1
+    ],
+    [
+     "English-speaking role",
+     1
+    ],
+    [
+     "Internship / apprenticeship / student role (off-target)",
+     0
+    ]
+   ],
+   "cat": "Development",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "ffb22ec37e18",
+   "firstSeen": "2026-12-04"
+  },
+  {
    "t": "Mitarbeiter:in Forschung & Entwicklung Lagertechnik",
    "co": "voestalpine",
    "loc": "Krems an der Donau",
@@ -1406,44 +1444,6 @@
    "french": false,
    "id": "48ab40290bfe",
    "firstSeen": "2026-11-16"
-  },
-  {
-   "t": "Qualitätsingenieur (m/w/d)",
-   "co": "Collins Aerospace",
-   "loc": "Lübeck",
-   "country": "DE",
-   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T140417Z%26rx_vp%3Dcpc",
-   "posted": "2026-12-03",
-   "source": "Indeed",
-   "fit": 43,
-   "tags": [
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Quality engineering",
-     1
-    ],
-    [
-     "Production",
-     1
-    ],
-    [
-     "English-speaking role",
-     1
-    ],
-    [
-     "Internship / apprenticeship / student role (off-target)",
-     0
-    ]
-   ],
-   "cat": "Development",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "ffb22ec37e18",
-   "firstSeen": "2026-12-04"
   },
   {
    "t": "Skiftesgående processoperatör Råjärn (vikariat)",
