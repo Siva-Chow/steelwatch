@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-05 15:14 UTC",
- "count": 44,
+ "generated": "2026-12-06 15:17 UTC",
+ "count": 41,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (28)",
-  "SuccessFactors": "ok (62)",
+  "Indeed": "ok (27)",
+  "SuccessFactors": "ok (87)",
   "Company feeds": "ok (1)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
@@ -278,44 +278,6 @@
    "firstSeen": "2026-11-14"
   },
   {
-   "t": "Research Engineer (Londonderry, NH)",
-   "co": "Outokumpu Careers",
-   "loc": "Londonderry, NH, US",
-   "country": "NH",
-   "url": "https://careers.outokumpu.com/talentcommunity/apply/1449507233/?locale=en_US",
-   "posted": "2026-11-18",
-   "source": "Career page",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Thermo simulation (FactSage)",
-     1
-    ],
-    [
-     "Senior / management / executive (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "260e838fd164",
-   "firstSeen": "2026-10-21"
-  },
-  {
    "t": "Prozessingenieur (m/w/d) Gießerei",
    "co": "Speira GmbH",
    "loc": "Neuss",
@@ -540,44 +502,6 @@
    "french": false,
    "id": "e174b77207d8",
    "firstSeen": "2026-10-31"
-  },
-  {
-   "t": "Ingenieur Produktoptimierung (w/m/d)",
-   "co": "Salzgitter AG",
-   "loc": "Peine",
-   "country": "DE",
-   "url": "https://www.salzgitter-ag.com/de/jobs-karriere/stellenangebote/details/ingenieur-produktoptimierung-wmd-6055.html",
-   "posted": "2026-10-20",
-   "source": "Indeed",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Process engineering",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "f1eaf7d61802",
-   "firstSeen": "2026-10-21"
   },
   {
    "t": "Embedded Software Engineer (m,w,d)",
@@ -840,44 +764,6 @@
    "french": false,
    "id": "88d83d2fbc7a",
    "firstSeen": "2026-10-27"
-  },
-  {
-   "t": "Furnace Systems & Plant Equipment Mechanical Engineer",
-   "co": "Outokumpu Careers",
-   "loc": "Londonderry, NH, US",
-   "country": "NH",
-   "url": "https://careers.outokumpu.com/talentcommunity/apply/1449618533/?locale=en_US",
-   "posted": "2026-11-18",
-   "source": "Career page",
-   "fit": 85,
-   "tags": [
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Process engineering",
-     1
-    ],
-    [
-     "Casting / foundry",
-     1
-    ],
-    [
-     "Senior / management / executive (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "3c406309a1e5",
-   "firstSeen": "2026-10-21"
   },
   {
    "t": "AI Solutions Engineer (all genders)",
@@ -1190,7 +1076,7 @@
    "co": "Collins Aerospace",
    "loc": "Lübeck",
    "country": "DE",
-   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T140405Z%26rx_vp%3Dcpc",
+   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T140405Z%26rx_vp%3Dcpc",
    "posted": "2026-12-03",
    "source": "Indeed",
    "fit": 65,
