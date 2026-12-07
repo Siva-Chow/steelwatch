@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-06 15:17 UTC",
- "count": 41,
+ "generated": "2026-12-07 18:33 UTC",
+ "count": 39,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (27)",
-  "SuccessFactors": "ok (87)",
-  "Company feeds": "ok (1)",
+  "Indeed": "ok (26)",
+  "SuccessFactors": "ok (88)",
+  "Company feeds": "ok (0)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
-  "Calderys (Imerys)": "ok (94)"
+  "Calderys (Imerys)": "ok (96)"
  },
  "jobs": [
   {
@@ -50,44 +50,6 @@
    "firstSeen": "2026-12-05"
   },
   {
-   "t": "Ingenieur:in Feuerfest (m/w/d)",
-   "co": "thyssenkrupp",
-   "loc": "Duisburg",
-   "country": "DE",
-   "url": "https://steeleurope.wd3.myworkdayjobs.com/Job_Board/job/Hamborn/Ingenieur-in-Feuerfest--m-w-d-_JR0000014170-1",
-   "posted": "2026-12-03",
-   "source": "Indeed",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Refractories",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "af455c5094f2",
-   "firstSeen": "2026-11-25"
-  },
-  {
    "t": "Junior Metallurgical Engineer, Stainless Steel Operations",
    "co": "RHI Magnesita",
    "loc": "",
@@ -124,6 +86,44 @@
    "french": false,
    "id": "04da880b5099",
    "firstSeen": "2026-12-03"
+  },
+  {
+   "t": "Ingenieur:in Feuerfest (m/w/d)",
+   "co": "thyssenkrupp",
+   "loc": "Duisburg",
+   "country": "DE",
+   "url": "https://steeleurope.wd3.myworkdayjobs.com/Job_Board/job/Hamborn/Ingenieur-in-Feuerfest--m-w-d-_JR0000014170-1",
+   "posted": "2026-12-03",
+   "source": "Indeed",
+   "fit": 100,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Metallurgy",
+     1
+    ],
+    [
+     "Refractories",
+     1
+    ],
+    [
+     "Materials",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "af455c5094f2",
+   "firstSeen": "2026-11-25"
   },
   {
    "t": "Masterarbeit zur Optimierung der freien Öffnungsrate von Gießpfannen im Stahlwerk",
@@ -1076,7 +1076,7 @@
    "co": "Collins Aerospace",
    "loc": "Lübeck",
    "country": "DE",
-   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T140405Z%26rx_vp%3Dcpc",
+   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261207T180438Z%26rx_vp%3Dcpc",
    "posted": "2026-12-03",
    "source": "Indeed",
    "fit": 65,
@@ -1186,44 +1186,6 @@
    "french": false,
    "id": "143fdece09b2",
    "firstSeen": "2026-10-30"
-  },
-  {
-   "t": "Konstruktionsingenieur (m/w/d) Anlagenbau Lebensmittelindustrie",
-   "co": "Albert Handtmann Holding GmbH & Co. KG",
-   "loc": "Biberach an der Riß",
-   "country": "DE",
-   "url": "https://jobs.handtmann.com/job/Konstruktionsingenieur-%28mwd%29-Anlagenbau-Lebensmittelindustrie/1084-de_DE",
-   "posted": "2026-10-22",
-   "source": "Indeed",
-   "fit": 55,
-   "tags": [
-    [
-     "Casting / foundry",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Production",
-     1
-    ],
-    [
-     "Mechanical engineering base",
-     1
-    ],
-    [
-     "Internship / apprenticeship / student role (off-target)",
-     0
-    ]
-   ],
-   "cat": "Development",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "83beaa5cc59e",
-   "firstSeen": "2026-10-22"
   },
   {
    "t": "Quality Engineer High‑Tech Manufacturing / Qualitätsingenieur:in High-Tech Fertigung",
@@ -1388,44 +1350,6 @@
    "french": false,
    "id": "7a48feb9f3ef",
    "firstSeen": "2026-12-04"
-  },
-  {
-   "t": "Projektingenieur (m/w/d)",
-   "co": "",
-   "loc": "Velbert",
-   "country": "DE",
-   "url": "https://join.com/companies/velco/16417032-projektingenieur-m-w-d?pid=a13795120131dbe48464",
-   "posted": "2026-07-08",
-   "source": "Indeed",
-   "fit": 35,
-   "tags": [
-    [
-     "Refractories",
-     1
-    ],
-    [
-     "Casting / foundry",
-     1
-    ],
-    [
-     "Mechanical engineering base",
-     1
-    ],
-    [
-     "English-speaking role",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Other",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "b2adef5c07f1",
-   "firstSeen": "2026-10-22"
   },
   {
    "t": "Manufacturing Electrical Engineer",
