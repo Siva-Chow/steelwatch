@@ -1,30 +1,11 @@
 {
- "generated": "2026-12-11 22:55 UTC",
- "count": 38,
+ "generated": "2026-12-12 21:37 UTC",
+ "count": 42,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": [
-   "query 'Metallurgie Ingenieur' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'Werkstoffingenieur Stahl' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'Prozessingenieur Stahl' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'Qualitätsingenieur Metall' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'Werkstoff Ingenieur Stahl' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'Prozessingenieur Metallurgie' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'Werkstoff Ingenieur Stahl' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'materials engineer steel' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'process engineer metallurgy' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'process engineer steel' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'ingénieur matériaux sidérurgie' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'ingénieur procédés métallurgie' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'Gießerei Ingenieur' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'Walzwerk Ingenieur' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'Metallurge' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'R&D Ingenieur Stahl' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'Metallurgie Ingenieur Stahl' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]",
-   "query 'metallurgist steel' failed: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/valig~indeed-jobs-scraper/run-sync-get-dataset-items?token=[redacted]"
-  ],
-  "SuccessFactors": "error: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/signalcrawl~successfactors-jobs-api/run-sync-get-dataset-items?token=[redacted]",
-  "Company feeds": "error: 403 Client Error: Forbidden for url: https://api.apify.com/v2/acts/fantastic-jobs~career-site-job-listing-api/run-sync-get-dataset-items?token=[redacted]",
+  "Indeed": "ok (41)",
+  "SuccessFactors": "ok (96)",
+  "Company feeds": "ok (1)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
   "Calderys (Imerys)": "ok (98)"
@@ -32,7 +13,7 @@
  "jobs": [
   {
    "t": "(Junior) Prozessingenieur Schmelzerei / Gießerei (m/w/d)",
-   "co": "",
+   "co": "Beinbauer Group",
    "loc": "Schwerte",
    "country": "DE",
    "url": "https://www.beinbauer-group.de/stellenangebot/junior-prozessingenieur-schmelzerei-giesserei-m-w-d-00006_000011/",
@@ -65,8 +46,84 @@
    "note": [],
    "offtype": false,
    "french": false,
-   "id": "76761040b7b8",
-   "firstSeen": "2026-12-05"
+   "id": "b59867ef736f",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "t": "Ingenieur:in Feuerfest (m/w/d)",
+   "co": "thyssenkrupp",
+   "loc": "Duisburg",
+   "country": "DE",
+   "url": "https://steeleurope.wd3.myworkdayjobs.com/Job_Board/job/Hamborn/Ingenieur-in-Feuerfest--m-w-d-_JR0000014170-1",
+   "posted": "2026-12-03",
+   "source": "Indeed",
+   "fit": 100,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Metallurgy",
+     1
+    ],
+    [
+     "Refractories",
+     1
+    ],
+    [
+     "Materials",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "af455c5094f2",
+   "firstSeen": "2026-11-25"
+  },
+  {
+   "t": "Prozessingenieur Massivumformung (all genders)",
+   "co": "Andritz",
+   "loc": "Göppingen",
+   "country": "DE",
+   "url": "https://careers.andritz.com/schulergroup/job/G%C3%B6ppingen-Prozessingenieur-Massivumformung-%28all-genders%29-Bade-73033/1367592957/",
+   "posted": "2026-07-24",
+   "source": "Indeed",
+   "fit": 100,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Materials",
+     1
+    ],
+    [
+     "Process engineering",
+     1
+    ],
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Non-engineering / worker / admin (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "784782623096",
+   "firstSeen": "2026-12-12"
   },
   {
    "t": "Junior Metallurgical Engineer, Stainless Steel Operations",
@@ -107,25 +164,55 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "t": "Ingenieur:in Feuerfest (m/w/d)",
-   "co": "thyssenkrupp",
-   "loc": "Duisburg",
-   "country": "DE",
-   "url": "https://steeleurope.wd3.myworkdayjobs.com/Job_Board/job/Hamborn/Ingenieur-in-Feuerfest--m-w-d-_JR0000014170-1",
-   "posted": "2026-12-03",
-   "source": "Indeed",
+   "t": "Product Engineer ECO Mechanics (m/f/*)",
+   "co": "Primetals Technologies",
+   "loc": "Linz, Austria",
+   "country": "",
+   "url": "https://careers.primetals.com/global/en/job/8663/Product-Engineer-ECO-Mechanics-m-f",
+   "posted": "2026-12-10",
+   "source": "Career page",
    "fit": 100,
    "tags": [
+    [
+     "Continuous casting",
+     1
+    ],
     [
      "Steel",
      1
     ],
     [
-     "Metallurgy",
+     "Casting / foundry",
      1
     ],
     [
-     "Refractories",
+     "Digitalization / Industry 4.0",
+     1
+    ],
+    [
+     "Internship / apprenticeship / student role (off-target)",
+     0
+    ]
+   ],
+   "cat": "Process",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "6f098f6f18e2",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "t": "(Junior) Prozessingenieur Schmelzerei / Gießerei (m/w/d)",
+   "co": "",
+   "loc": "Schwerte",
+   "country": "DE",
+   "url": "https://www.beinbauer-group.de/stellenangebot/junior-prozessingenieur-schmelzerei-giesserei-m-w-d-00006_000011/",
+   "posted": "2026-12-03",
+   "source": "Indeed",
+   "fit": 100,
+   "tags": [
+    [
+     "Metallurgy",
      1
     ],
     [
@@ -133,7 +220,15 @@
      1
     ],
     [
-     "Sales / trading (off-target)",
+     "Process engineering",
+     1
+    ],
+    [
+     "Casting / foundry",
+     1
+    ],
+    [
+     "Non-engineering / worker / admin (off-target)",
      0
     ]
    ],
@@ -141,8 +236,8 @@
    "note": [],
    "offtype": false,
    "french": false,
-   "id": "af455c5094f2",
-   "firstSeen": "2026-11-25"
+   "id": "76761040b7b8",
+   "firstSeen": "2026-12-05"
   },
   {
    "t": "Masterarbeit zur Optimierung der freien Öffnungsrate von Gießpfannen im Stahlwerk",
@@ -707,44 +802,6 @@
    "firstSeen": "2026-11-12"
   },
   {
-   "t": "Abteilungsleitung (m,w,d) Batterieentwicklung und -produktion",
-   "co": "",
-   "loc": "Augsburg",
-   "country": "DE",
-   "url": "https://jobs.fraunhofer.de/job/Augsburg-Abteilungsleitung-%28m%2Cw%2Cd%29-Batterieentwicklung-und-produktion-86159/1451399233/",
-   "posted": "2026-10-26",
-   "source": "Indeed",
-   "fit": 91,
-   "tags": [
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Process engineering",
-     1
-    ],
-    [
-     "Casting / foundry",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Non-engineering / worker / admin (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "88d83d2fbc7a",
-   "firstSeen": "2026-10-27"
-  },
-  {
    "t": "AI Solutions Engineer (all genders)",
    "co": "RHI Magnesita",
    "loc": "Wien, AT, 1120",
@@ -1055,7 +1112,7 @@
    "co": "Collins Aerospace",
    "loc": "Lübeck",
    "country": "DE",
-   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261208T140419Z%26rx_vp%3Dcpc",
+   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T180408Z%26rx_vp%3Dcpc",
    "posted": "2026-12-03",
    "source": "Indeed",
    "fit": 65,
@@ -1165,6 +1222,40 @@
    "french": false,
    "id": "143fdece09b2",
    "firstSeen": "2026-10-30"
+  },
+  {
+   "t": "Quality Assurance Engineer / Qualitätsingenieur (m/w/d)",
+   "co": "ELAC SONAR GmbH",
+   "loc": "Kiel",
+   "country": "DE",
+   "url": "https://www.elac-sonar.de/career/career-detail-page?tx_h2layout_jobsxml%5Baction%5D=show&tx_h2layout_jobsxml%5Bcontroller%5D=ShowJobs&tx_h2layout_jobsxml%5Bjobalias%5D=quality-assurance-engineer--qualittsingenieur-mwd&tx_h2layout_jobsxml%5Bjobid%5D=182&cHash=2c3471a24d0239c53b0b6e44028bca1e",
+   "posted": "2026-12-08",
+   "source": "Indeed",
+   "fit": 54,
+   "tags": [
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Quality engineering",
+     1
+    ],
+    [
+     "English-speaking role",
+     1
+    ],
+    [
+     "Non-engineering / worker / admin (off-target)",
+     0
+    ]
+   ],
+   "cat": "Development",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "47d6a7c4700c",
+   "firstSeen": "2026-12-12"
   },
   {
    "t": "Quality Engineer High‑Tech Manufacturing / Qualitätsingenieur:in High-Tech Fertigung",
@@ -1293,6 +1384,42 @@
    "french": false,
    "id": "49186a7c4935",
    "firstSeen": "2026-11-19"
+  },
+  {
+   "t": "Qualitätsingenieur (m/w/d/o) - Kundenreklamationen",
+   "co": "Liebherr Group",
+   "loc": "Deggendorf",
+   "country": "DE",
+   "url": "https://careers.liebherr.com/job/Deggendorf-Qualit%C3%A4tsingenieur-%28mwdo%29-Kundenreklamationen/1463274233/?feedId=335501",
+   "posted": "2026-12-04",
+   "source": "Indeed",
+   "fit": 36,
+   "tags": [
+    [
+     "Quality engineering",
+     1
+    ],
+    [
+     "Production",
+     1
+    ],
+    [
+     "English-speaking role",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Quality",
+   "note": [
+    "Asks for fluent German"
+   ],
+   "offtype": false,
+   "french": false,
+   "id": "a1b116578f9d",
+   "firstSeen": "2026-12-12"
   },
   {
    "t": "Qualitätsingenieur (m/w/d) - Kundenreklamationen",
