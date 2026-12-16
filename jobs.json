@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-15 00:40 UTC",
- "count": 39,
+ "generated": "2026-12-16 01:56 UTC",
+ "count": 38,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (34)",
+  "Indeed": "ok (42)",
   "SuccessFactors": "ok (96)",
   "Company feeds": "ok (1)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
-  "SSAB": "ok (98)",
-  "Calderys (Imerys)": "ok (99)"
+  "SSAB": "ok (100)",
+  "Calderys (Imerys)": "ok (100)"
  },
  "jobs": [
   {
@@ -464,120 +464,6 @@
    "firstSeen": "2026-11-02"
   },
   {
-   "t": "Ingenieur (w/m/d)",
-   "co": "Salzgitter AG",
-   "loc": "Ilsenburg",
-   "country": "DE",
-   "url": "https://www.salzgitter-ag.com/de/jobs-karriere/stellenangebote/details/ingenieur-wmd-technische-auftragsverschluesselung-6075.html",
-   "posted": "2026-10-30",
-   "source": "Indeed",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "4e1b2c5e2221",
-   "firstSeen": "2026-10-31"
-  },
-  {
-   "t": "Ingenieur (w/m/d) technische Auftragsverschlüsselung",
-   "co": "Ilsenburger Grobblech GmbH",
-   "loc": "Ilsenburg",
-   "country": "DE",
-   "url": "https://www.ilsenburger-grobblech.de/de/jobs-karriere/stellenangebote/details/ingenieur-wmd-technische-auftragsverschluesselung-6075.html",
-   "posted": "2026-10-30",
-   "source": "Indeed",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "d999c285a44d",
-   "firstSeen": "2026-10-31"
-  },
-  {
-   "t": "Ingenieur (w/m/d) technische Auftragsverschlüsselung",
-   "co": "Salzgitter Konzern",
-   "loc": "Ilsenburg, Germany",
-   "country": "",
-   "url": "https://jobs.salzgitter-ag.com/alle/job/Ilsenburg-Ingenieur-%28wmd%29-technische-Auftragsverschl%C3%BCsselung-ST/1452928933/",
-   "posted": "2026-10-30",
-   "source": "Career page",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "e174b77207d8",
-   "firstSeen": "2026-10-31"
-  },
-  {
    "t": "Lean Consultant (m/w/d) ((Prozessingenieur (m/w/d))",
    "co": "Hirschvogel Group",
    "loc": "Schongau",
@@ -760,44 +646,6 @@
    "french": false,
    "id": "2dea9566ba10",
    "firstSeen": "2026-11-30"
-  },
-  {
-   "t": "Wissenschaftliche*r Mitarbeiter*in (m, w, d) Gießereitechnik",
-   "co": "",
-   "loc": "Garching bei München",
-   "country": "DE",
-   "url": "https://jobs.fraunhofer.de/job/Garching-bei-M%C3%BCnchen-Wissenschaftlicher-Mitarbeiterin-%28m%2C-w%2C-d%29-Gie%C3%9Fereitechnik-85748/1452914133/",
-   "posted": "2026-10-30",
-   "source": "Indeed",
-   "fit": 84,
-   "tags": [
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Casting / foundry",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Production",
-     1
-    ],
-    [
-     "Non-engineering / worker / admin (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "fae2345d3d36",
-   "firstSeen": "2026-10-31"
   },
   {
    "t": "Ingenieur Werkstofftechnik (w/m/d)",
@@ -1034,7 +882,7 @@
    "co": "Collins Aerospace",
    "loc": "Lübeck",
    "country": "DE",
-   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261214T220446Z%26rx_vp%3Dcpc",
+   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01892927&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01892927%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Dae5513bd-ef68-11f1-a9e2-27130d6d3864%26rx_job%3D01892927%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261215T220410Z%26rx_vp%3Dcpc",
    "posted": "2026-12-03",
    "source": "Indeed",
    "fit": 65,
@@ -1104,6 +952,62 @@
    "french": false,
    "id": "356e359458fb",
    "firstSeen": "2026-11-24"
+  },
+  {
+   "t": "Elektroingenieur für die Instandhaltung, Gießerei / Electrical Engineer Maintenance, Casting - VEFK (m/w/d) - Gigafactory Berlin-Brandenburg",
+   "co": "Tesla",
+   "loc": "Grünheide (Mark)",
+   "country": "DE",
+   "url": "https://www.tesla.com/careers/search/job/292566?source=Indeed",
+   "posted": "2026-12-10",
+   "source": "Indeed",
+   "fit": 58,
+   "tags": [
+    [
+     "Casting / foundry",
+     1
+    ],
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Production",
+     1
+    ],
+    [
+     "Non-engineering / worker / admin (off-target)",
+     0
+    ]
+   ],
+   "cat": "Development",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "e08e8ece8cbf",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "t": "Kvalitetsingenjör med fokus på verksamhetsutveckling",
+   "co": "SSAB",
+   "loc": "Luleå, Sweden",
+   "country": "SE",
+   "url": "https://iaacwm.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/SSAB/job/3673",
+   "posted": "2026-12-15",
+   "source": "Career page",
+   "fit": 57,
+   "tags": [
+    [
+     "Quality engineering",
+     1
+    ]
+   ],
+   "cat": "Quality",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "7d94edf010fd",
+   "firstSeen": "2026-12-16"
   },
   {
    "t": "Quality Assurance Engineer / Qualitätsingenieur (m/w/d)",
@@ -1372,6 +1276,44 @@
    "french": false,
    "id": "c6e1b8a6911b",
    "firstSeen": "2026-11-18"
+  },
+  {
+   "t": "Persönlicher Referent des CEO – Technik & Geschäftsentwicklung (m/w/d)",
+   "co": "DIHAG HOLDING GmbH",
+   "loc": "Düsseldorf",
+   "country": "DE",
+   "url": "https://join.com/companies/dihag/17040867-persoenlicher-referent-des-ceo-technik-und-geschaeftsentwicklung-m-w-d?pid=a13795120131dbe48464",
+   "posted": "2026-12-14",
+   "source": "Indeed",
+   "fit": 28,
+   "tags": [
+    [
+     "Casting / foundry",
+     1
+    ],
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Production",
+     1
+    ],
+    [
+     "Mechanical engineering base",
+     1
+    ],
+    [
+     "Internship / apprenticeship / student role (off-target)",
+     0
+    ]
+   ],
+   "cat": "Development",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "43c83110e513",
+   "firstSeen": "2026-12-16"
   },
   {
    "t": "Junior NOC Engineer Job Details | Outokumpu Careers",
