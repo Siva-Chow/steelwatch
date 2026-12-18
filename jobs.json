@@ -1,16 +1,54 @@
 {
- "generated": "2026-12-17 12:26 UTC",
- "count": 39,
+ "generated": "2026-12-18 12:01 UTC",
+ "count": 40,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (33)",
+  "Indeed": "ok (31)",
   "SuccessFactors": "ok (96)",
-  "Company feeds": "ok (1)",
+  "Company feeds": "ok (0)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
   "Calderys (Imerys)": "ok (100)"
  },
  "jobs": [
+  {
+   "t": "Prozessingenieur Massivumformung (all genders)",
+   "co": "Andritz",
+   "loc": "Göppingen",
+   "country": "DE",
+   "url": "https://careers.andritz.com/schulergroup/job/G%C3%B6ppingen-Prozessingenieur-Massivumformung-%28all-genders%29-Bade-73033/1367592957/",
+   "posted": "2026-07-24",
+   "source": "Indeed",
+   "fit": 100,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Materials",
+     1
+    ],
+    [
+     "Process engineering",
+     1
+    ],
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Non-engineering / worker / admin (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "784782623096",
+   "firstSeen": "2026-12-12"
+  },
   {
    "t": "(Junior) Prozessingenieur Schmelzerei / Gießerei (m/w/d)",
    "co": "Beinbauer Group",
@@ -86,44 +124,6 @@
    "french": false,
    "id": "af455c5094f2",
    "firstSeen": "2026-11-25"
-  },
-  {
-   "t": "Prozessingenieur Massivumformung (all genders)",
-   "co": "Andritz",
-   "loc": "Göppingen",
-   "country": "DE",
-   "url": "https://careers.andritz.com/schulergroup/job/G%C3%B6ppingen-Prozessingenieur-Massivumformung-%28all-genders%29-Bade-73033/1367592957/",
-   "posted": "2026-07-24",
-   "source": "Indeed",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Process engineering",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Non-engineering / worker / admin (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "784782623096",
-   "firstSeen": "2026-12-12"
   },
   {
    "t": "Product Engineer ECO Mechanics (m/f/*)",
@@ -392,78 +392,6 @@
    "firstSeen": "2026-11-14"
   },
   {
-   "t": "Prozessingenieur (m/w/d) Gießerei",
-   "co": "Speira GmbH",
-   "loc": "Neuss",
-   "country": "DE",
-   "url": "https://jobs.speira.com/job/Neuss-Prozessingenieur-%28mwd%29-Gie%C3%9Ferei-41468/1375377155/",
-   "posted": "2026-11-02",
-   "source": "Indeed",
-   "fit": 100,
-   "tags": [
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Process engineering",
-     1
-    ],
-    [
-     "Casting / foundry",
-     1
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "6ed30a7ec0bf",
-   "firstSeen": "2026-11-02"
-  },
-  {
-   "t": "Betriebsingenieur (m/w/d) Gießerei",
-   "co": "Speira GmbH",
-   "loc": "Neuss",
-   "country": "DE",
-   "url": "https://jobs.speira.com/job/Neuss-Betriebsingenieur-%28mwd%29-Gie%C3%9Ferei-41468/1375377655/",
-   "posted": "2026-11-02",
-   "source": "Indeed",
-   "fit": 100,
-   "tags": [
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Process engineering",
-     1
-    ],
-    [
-     "Casting / foundry",
-     1
-    ],
-    [
-     "Senior / management / executive (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "92facaaff1bd",
-   "firstSeen": "2026-11-02"
-  },
-  {
    "t": "Lean Consultant (m/w/d) ((Prozessingenieur (m/w/d))",
    "co": "Hirschvogel Group",
    "loc": "Schongau",
@@ -608,6 +536,44 @@
    "french": false,
    "id": "8f97d56543b9",
    "firstSeen": "2026-11-12"
+  },
+  {
+   "t": "Prozessingenieur:in Elektrik",
+   "co": "voestalpine",
+   "loc": "Linz",
+   "country": "AT",
+   "url": "https://jobs.voestalpine.com/index.php?ac=jobad&id=22286",
+   "posted": "2026-12-17",
+   "source": "Indeed",
+   "fit": 90,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Metallurgy",
+     1
+    ],
+    [
+     "Process engineering",
+     1
+    ],
+    [
+     "Iron / blast furnace",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Development",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "ee25584431b7",
+   "firstSeen": "2026-12-18"
   },
   {
    "t": "AI Solutions Engineer (all genders)",
@@ -1082,6 +1048,50 @@
    "french": false,
    "id": "f29e579e8416",
    "firstSeen": "2026-11-19"
+  },
+  {
+   "t": "Laboratorieingenjör till SSAB i Oxelösund",
+   "co": "SSAB",
+   "loc": "Oxelösund, Sweden",
+   "country": "SE",
+   "url": "https://iaacwm.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/SSAB/job/3727",
+   "posted": "2026-12-18",
+   "source": "Career page",
+   "fit": 48,
+   "tags": [
+    [
+     "Other",
+     1
+    ]
+   ],
+   "cat": "Other",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "38f1c65d94fd",
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "t": "Projektledare/Elkraftsingenjör med inriktning mot högspänning",
+   "co": "SSAB",
+   "loc": "Luleå, Sweden",
+   "country": "SE",
+   "url": "https://iaacwm.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/SSAB/job/3975",
+   "posted": "2026-12-18",
+   "source": "Career page",
+   "fit": 48,
+   "tags": [
+    [
+     "Other",
+     1
+    ]
+   ],
+   "cat": "Other",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "e1e06951cf37",
+   "firstSeen": "2026-12-18"
   },
   {
    "t": "Miljöingenjör",
