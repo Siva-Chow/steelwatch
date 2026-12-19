@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18 12:01 UTC",
- "count": 40,
+ "generated": "2026-12-19 11:32 UTC",
+ "count": 42,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (31)",
+  "Indeed": "ok (43)",
   "SuccessFactors": "ok (96)",
-  "Company feeds": "ok (0)",
+  "Company feeds": "ok (1)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
   "Calderys (Imerys)": "ok (100)"
@@ -48,6 +48,44 @@
    "french": false,
    "id": "784782623096",
    "firstSeen": "2026-12-12"
+  },
+  {
+   "t": "Steel Structure Engineer (m/f/*)",
+   "co": "Primetals Technologies",
+   "loc": "Linz, Austria",
+   "country": "",
+   "url": "https://careers.primetals.com/global/en/job/8712/Steel-Structure-Engineer-m-f",
+   "posted": "2026-12-18",
+   "source": "Career page",
+   "fit": 100,
+   "tags": [
+    [
+     "Continuous casting",
+     1
+    ],
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Casting / foundry",
+     1
+    ],
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Internship / apprenticeship / student role (off-target)",
+     0
+    ]
+   ],
+   "cat": "Development",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "cebea4ec9174",
+   "firstSeen": "2026-12-19"
   },
   {
    "t": "(Junior) Prozessingenieur Schmelzerei / Gießerei (m/w/d)",
@@ -1362,6 +1400,40 @@
    "french": false,
    "id": "43c83110e513",
    "firstSeen": "2026-12-16"
+  },
+  {
+   "t": "Junior Qualitätsprüfer (WE/WA, Doku) (m/w/d)",
+   "co": "BlackBoar",
+   "loc": "Villingen-Schwenningen",
+   "country": "DE",
+   "url": "https://jobs.ashbyhq.com/blackboar/7ff42766-ee83-400d-bee9-cc268447eeb0?utm_source=zyblnP0JgN",
+   "posted": "2026-12-18",
+   "source": "Indeed",
+   "fit": 24,
+   "tags": [
+    [
+     "LiDAR / sensing / automation",
+     1
+    ],
+    [
+     "Quality engineering",
+     1
+    ],
+    [
+     "Entry-level friendly",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Quality",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "85a82f4c82e0",
+   "firstSeen": "2026-12-19"
   },
   {
    "t": "Junior NOC Engineer Job Details | Outokumpu Careers",
