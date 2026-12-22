@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-21 14:21 UTC",
+ "generated": "2026-12-22 13:32 UTC",
  "count": 42,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (52)",
-  "SuccessFactors": "ok (96)",
+  "Indeed": "ok (50)",
+  "SuccessFactors": "error: HTTPSConnectionPool(host='api.apify.com', port=443): Read timed out. (read timeout=280)",
   "Company feeds": "ok (1)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
