@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23 13:10 UTC",
- "count": 44,
+ "generated": "2026-12-24 13:18 UTC",
+ "count": 46,
  "status": {
   "Seed": "ok (16)",
   "Indeed": "ok (49)",
@@ -8,7 +8,7 @@
   "Company feeds": "ok (2)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
-  "Calderys (Imerys)": "ok (98)"
+  "Calderys (Imerys)": "ok (99)"
  },
  "jobs": [
   {
@@ -844,6 +844,44 @@
    "firstSeen": "2026-11-12"
   },
   {
+   "t": "Auszubildender Werkstoffprüfer Wärmebehandlung",
+   "co": "CIREX GmbH",
+   "loc": "Soest",
+   "country": "DE",
+   "url": "https://cirexfeinguss.de/auszubildender-werkstoffprufer/",
+   "posted": "2026-12-23",
+   "source": "Indeed",
+   "fit": 76,
+   "tags": [
+    [
+     "Materials",
+     1
+    ],
+    [
+     "Casting / foundry",
+     1
+    ],
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Quality engineering",
+     1
+    ],
+    [
+     "Internship / apprenticeship / student role (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "0e950c3f28df",
+   "firstSeen": "2026-12-24"
+  },
+  {
    "t": "Quality Engineer / Qualitätsingenieur:in",
    "co": "ASML Deutschland",
    "loc": "Berlin",
@@ -920,6 +958,44 @@
    "french": false,
    "id": "1d13593b5bc4",
    "firstSeen": "2026-11-13"
+  },
+  {
+   "t": "Qualitätsingenieur (m/w/d)",
+   "co": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
+   "loc": "Lübeck",
+   "country": "DE",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/DE-SH-LUBECK-BLDG-1--Revalstr-1--BLDG-1/Qualittsingenieur--m-w-d-_01892927",
+   "posted": "2026-12-04",
+   "source": "Indeed",
+   "fit": 65,
+   "tags": [
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Quality engineering",
+     1
+    ],
+    [
+     "Production",
+     1
+    ],
+    [
+     "English-speaking role",
+     1
+    ],
+    [
+     "Internship / apprenticeship / student role (off-target)",
+     0
+    ]
+   ],
+   "cat": "Development",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "87716769260d",
+   "firstSeen": "2026-12-24"
   },
   {
    "t": "Qualitätsingenieur (m/w/d)",
