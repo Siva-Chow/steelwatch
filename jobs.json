@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24 13:18 UTC",
+ "generated": "2026-12-25 13:07 UTC",
  "count": 46,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (49)",
+  "Indeed": "ok (47)",
   "SuccessFactors": "ok (96)",
   "Company feeds": "ok (2)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
@@ -1292,28 +1292,6 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "t": "Laboratorieingenjör",
-   "co": "SSAB",
-   "loc": "Luleå, Sweden",
-   "country": "SE",
-   "url": "https://iaacwm.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/SSAB/job/3177",
-   "posted": "2026-11-09",
-   "source": "Career page",
-   "fit": 48,
-   "tags": [
-    [
-     "Other",
-     1
-    ]
-   ],
-   "cat": "Other",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "14f4b120b5f7",
-   "firstSeen": "2026-11-09"
-  },
-  {
    "t": "Automation Engineer",
    "co": "SSAB",
    "loc": "Finspång, Sweden",
@@ -1604,6 +1582,44 @@
    "french": false,
    "id": "af75b50e1f5f",
    "firstSeen": "2026-11-19"
+  },
+  {
+   "t": "Gruppenführer (m/w/d) Gießerei",
+   "co": "Everllence SE",
+   "loc": "Augsburg",
+   "country": "DE",
+   "url": "https://jobs.everllence.com/job/Augsburg-Gruppenf%C3%BChrer-%28mwd%29-Gie%C3%9Ferei-86153/1467202533/",
+   "posted": "2026-12-24",
+   "source": "Indeed",
+   "fit": 14,
+   "tags": [
+    [
+     "Casting / foundry",
+     1
+    ],
+    [
+     "R&D / development",
+     1
+    ],
+    [
+     "Quality engineering",
+     1
+    ],
+    [
+     "Production",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Development",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "107fc0396c92",
+   "firstSeen": "2026-12-25"
   }
  ]
 }
