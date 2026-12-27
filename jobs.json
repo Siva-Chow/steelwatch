@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26 12:30 UTC",
- "count": 46,
+ "generated": "2026-12-27 12:43 UTC",
+ "count": 50,
  "status": {
   "Seed": "ok (16)",
   "Indeed": "ok (47)",
   "SuccessFactors": "ok (96)",
   "Company feeds": "ok (1)",
-  "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
+  "thyssenkrupp Steel Europe": "ok (7)",
   "SSAB": "ok (100)",
   "Calderys (Imerys)": "ok (99)"
  },
@@ -844,6 +844,32 @@
    "firstSeen": "2026-11-12"
   },
   {
+   "t": "Ingenieur:in Feuerfest (m/w/d)",
+   "co": "thyssenkrupp Steel Europe",
+   "loc": "Hamborn",
+   "country": "DE",
+   "url": "https://steeleurope.wd3.myworkdayjobs.com/en-US/Job_Board/job/Hamborn/Ingenieur-in-Feuerfest--m-w-d-_JR0000014170-1",
+   "posted": "2026-12-03",
+   "source": "Career page",
+   "fit": 78,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Refractories",
+     1
+    ]
+   ],
+   "cat": "Other",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "fe6c3ab65acb",
+   "firstSeen": "2026-12-27"
+  },
+  {
    "t": "Auszubildender Werkstoffprüfer Wärmebehandlung",
    "co": "CIREX GmbH",
    "loc": "Soest",
@@ -920,6 +946,32 @@
    "french": false,
    "id": "5834f7a3a39e",
    "firstSeen": "2026-11-12"
+  },
+  {
+   "t": "Maschinenbauingenieur:in - Kraftwerke (m/w/d)",
+   "co": "thyssenkrupp Steel Europe",
+   "loc": "Hamborn",
+   "country": "DE",
+   "url": "https://steeleurope.wd3.myworkdayjobs.com/en-US/Job_Board/job/Hamborn/Maschinenbauingenieur-in---Kraftwerke--m-w-d-_JR0000014214-1",
+   "posted": "2026-12-08",
+   "source": "Career page",
+   "fit": 71,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Mechanical engineering base",
+     1
+    ]
+   ],
+   "cat": "Other",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "206d6eed6b00",
+   "firstSeen": "2026-12-27"
   },
   {
    "t": "Quality Control Tech - 2nd Shift",
@@ -1034,6 +1086,50 @@
    "french": false,
    "id": "ffb22ec37e18",
    "firstSeen": "2026-12-04"
+  },
+  {
+   "t": "Ingenieur:in Instandhaltung Mechanik - Warmbandwerk 2 - befristet für 12 Monate (m/w/d)",
+   "co": "thyssenkrupp Steel Europe",
+   "loc": "Hamborn",
+   "country": "DE",
+   "url": "https://steeleurope.wd3.myworkdayjobs.com/en-US/Job_Board/job/Hamborn/Ingenieur-in-Instandhaltung-Mechanik---Warmbandwerk-2---befristet-fr-12-Monate--m-w-d-_JR0000014276",
+   "posted": "2026-12-21",
+   "source": "Career page",
+   "fit": 64,
+   "tags": [
+    [
+     "Steel",
+     1
+    ]
+   ],
+   "cat": "Other",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "62c4910f7053",
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "t": "Ingenieur:in Elektrotechnik (m/w/d)",
+   "co": "thyssenkrupp Steel Europe",
+   "loc": "Bochum",
+   "country": "DE",
+   "url": "https://steeleurope.wd3.myworkdayjobs.com/en-US/Job_Board/job/Bochum/Ingenieur-in-Elektrotechnik--m-w-d-_JR0000014265-1",
+   "posted": "2026-12-21",
+   "source": "Career page",
+   "fit": 64,
+   "tags": [
+    [
+     "Steel",
+     1
+    ]
+   ],
+   "cat": "Other",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "b2e3aaf826f7",
+   "firstSeen": "2026-12-27"
   },
   {
    "t": "Mitarbeiter:in Forschung & Entwicklung Lagertechnik",
