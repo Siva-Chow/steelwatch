@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27 12:43 UTC",
- "count": 50,
+ "generated": "2026-12-28 15:40 UTC",
+ "count": 45,
  "status": {
   "Seed": "ok (16)",
   "Indeed": "ok (47)",
-  "SuccessFactors": "ok (96)",
+  "SuccessFactors": "ok (86)",
   "Company feeds": "ok (1)",
-  "thyssenkrupp Steel Europe": "ok (7)",
+  "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
   "Calderys (Imerys)": "ok (99)"
  },
@@ -508,114 +508,6 @@
    "firstSeen": "2026-11-24"
   },
   {
-   "t": "Qualitätsingenieur (m/w/d)",
-   "co": "Howmet Aerospace",
-   "loc": "Bestwig",
-   "country": "DE",
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/de/job/120131",
-   "posted": "2026-11-06",
-   "source": "Indeed",
-   "fit": 92,
-   "tags": [
-    [
-     "LiDAR / sensing / automation",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Quality engineering",
-     1
-    ],
-    [
-     "Production",
-     1
-    ]
-   ],
-   "cat": "Development",
-   "note": [
-    "Asks for fluent German"
-   ],
-   "offtype": false,
-   "french": false,
-   "id": "0ae8f3fe8d90",
-   "firstSeen": "2026-11-12"
-  },
-  {
-   "t": "Qualitätsingenieur (m/w/d) Partikelemissionsmessungen Wägeraum",
-   "co": "Rolls-Royce",
-   "loc": "Friedrichshafen",
-   "country": "DE",
-   "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/professional/job/Friedrichshafen/Qualittsingenieur--m-w-d--Partikelemissionsmessungen-Wgeraum_JR6161548-2",
-   "posted": "2026-11-10",
-   "source": "Indeed",
-   "fit": 91,
-   "tags": [
-    [
-     "Process engineering",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Quality engineering",
-     1
-    ],
-    [
-     "Mechanical engineering base",
-     1
-    ]
-   ],
-   "cat": "Development",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "3da676e15466",
-   "firstSeen": "2026-11-12"
-  },
-  {
-   "t": "(Sr.) Process Engineer (Metallurge Vakuumanlagen) (m/w/d)",
-   "co": "SMS group GmbH",
-   "loc": "Mönchengladbach",
-   "country": "DE",
-   "url": "https://career.sms-group.com/de/jobs/45055/sr-process-engineer-metallurge-vakuumanlagen-mwd",
-   "posted": "2026-11-04",
-   "source": "Indeed",
-   "fit": 91,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Process engineering",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Development",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "8f97d56543b9",
-   "firstSeen": "2026-11-12"
-  },
-  {
    "t": "Prozessingenieur:in Elektrik",
    "co": "voestalpine",
    "loc": "Linz",
@@ -806,44 +698,6 @@
    "firstSeen": "2026-11-28"
   },
   {
-   "t": "Qualitätsingenieur Metall (m/w/d) - zunächst befristet auf 1 Jahr",
-   "co": "",
-   "loc": "Affalterbach",
-   "country": "DE",
-   "url": "https://t.gohiring.com/h/383e5ecf56974e424855e9599cf0a1944f84e98435d35d6a0eea068d3a8216e1?source=Indeed",
-   "posted": "2026-11-12",
-   "source": "Indeed",
-   "fit": 79,
-   "tags": [
-    [
-     "Casting / foundry",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Quality engineering",
-     1
-    ],
-    [
-     "Production",
-     1
-    ],
-    [
-     "Non-engineering / worker / admin (off-target)",
-     0
-    ]
-   ],
-   "cat": "Development",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "4db391968c61",
-   "firstSeen": "2026-11-12"
-  },
-  {
    "t": "Ingenieur:in Feuerfest (m/w/d)",
    "co": "thyssenkrupp Steel Europe",
    "loc": "Hamborn",
@@ -906,46 +760,6 @@
    "french": false,
    "id": "0e950c3f28df",
    "firstSeen": "2026-12-24"
-  },
-  {
-   "t": "Quality Engineer / Qualitätsingenieur:in",
-   "co": "ASML Deutschland",
-   "loc": "Berlin",
-   "country": "DE",
-   "url": "https://www.asml.com/de-de/karriere/stellenangebote/quality-engineer--qualitatsingenieurin-j00356402",
-   "posted": "2026-11-08",
-   "source": "Indeed",
-   "fit": 73,
-   "tags": [
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Inclusions / clean steel",
-     1
-    ],
-    [
-     "R&D / development",
-     1
-    ],
-    [
-     "Quality engineering",
-     1
-    ],
-    [
-     "Non-engineering / worker / admin (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [
-    "Asks for fluent German"
-   ],
-   "offtype": false,
-   "french": false,
-   "id": "5834f7a3a39e",
-   "firstSeen": "2026-11-12"
   },
   {
    "t": "Maschinenbauingenieur:in - Kraftwerke (m/w/d)",
