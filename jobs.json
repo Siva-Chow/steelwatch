@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-30 13:43 UTC",
+ "generated": "2026-12-31 13:56 UTC",
  "count": 43,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (42)",
+  "Indeed": "ok (35)",
   "SuccessFactors": "ok (96)",
   "Company feeds": "ok (0)",
   "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
   "SSAB": "ok (100)",
-  "Calderys (Imerys)": "ok (99)"
+  "Calderys (Imerys)": "ok (98)"
  },
  "jobs": [
   {
@@ -50,6 +50,44 @@
    "french": false,
    "id": "6dd10f4c507a",
    "firstSeen": "2026-12-23"
+  },
+  {
+   "t": "Junior Metallurgical Engineer, Stainless Steel Operations",
+   "co": "RHI Magnesita",
+   "loc": "",
+   "country": "",
+   "url": "https://careers.rhimagnesita.com/talentcommunity/apply/1379124357/?locale=en_US",
+   "posted": "2026-12-31",
+   "source": "Career page",
+   "fit": 100,
+   "tags": [
+    [
+     "Steel",
+     1
+    ],
+    [
+     "Metallurgy",
+     1
+    ],
+    [
+     "Refractories",
+     1
+    ],
+    [
+     "Materials",
+     1
+    ],
+    [
+     "Sales / trading (off-target)",
+     0
+    ]
+   ],
+   "cat": "Materials",
+   "note": [],
+   "offtype": false,
+   "french": false,
+   "id": "04da880b5099",
+   "firstSeen": "2026-12-03"
   },
   {
    "t": "Steel Structure Engineer (m/f/*)",
@@ -240,44 +278,6 @@
    "french": false,
    "id": "6f098f6f18e2",
    "firstSeen": "2026-12-12"
-  },
-  {
-   "t": "Junior Metallurgical Engineer, Stainless Steel Operations",
-   "co": "RHI Magnesita",
-   "loc": "",
-   "country": "",
-   "url": "https://careers.rhimagnesita.com/talentcommunity/apply/1379124357/?locale=en_US",
-   "posted": "2026-12-02",
-   "source": "Career page",
-   "fit": 100,
-   "tags": [
-    [
-     "Steel",
-     1
-    ],
-    [
-     "Metallurgy",
-     1
-    ],
-    [
-     "Refractories",
-     1
-    ],
-    [
-     "Materials",
-     1
-    ],
-    [
-     "Sales / trading (off-target)",
-     0
-    ]
-   ],
-   "cat": "Materials",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "04da880b5099",
-   "firstSeen": "2026-12-03"
   },
   {
    "t": "(Junior) Prozessingenieur Schmelzerei / Gießerei (m/w/d)",
