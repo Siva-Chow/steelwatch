@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31 13:56 UTC",
- "count": 43,
+ "generated": "2027-01-01 14:33 UTC",
+ "count": 42,
  "status": {
   "Seed": "ok (16)",
-  "Indeed": "ok (35)",
+  "Indeed": "ok (28)",
   "SuccessFactors": "ok (96)",
   "Company feeds": "ok (0)",
-  "thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
+  "thyssenkrupp Steel Europe": "ok (7)",
   "SSAB": "ok (100)",
   "Calderys (Imerys)": "ok (98)"
  },
@@ -1126,28 +1126,6 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "t": "Automation Engineer",
-   "co": "SSAB",
-   "loc": "Finspång, Sweden",
-   "country": "SE",
-   "url": "https://iaacwm.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/SSAB/job/3449",
-   "posted": "2026-11-13",
-   "source": "Career page",
-   "fit": 48,
-   "tags": [
-    [
-     "Other",
-     1
-    ]
-   ],
-   "cat": "Other",
-   "note": [],
-   "offtype": false,
-   "french": false,
-   "id": "48ab40290bfe",
-   "firstSeen": "2026-11-16"
-  },
-  {
    "t": "Skiftesgående processoperatör Råjärn (vikariat)",
    "co": "SSAB",
    "loc": "Luleå, Sweden",
@@ -1285,7 +1263,7 @@
    "loc": "Calvert, AL, US",
    "country": "AL",
    "url": "https://careers.outokumpu.com/talentcommunity/apply/1384202633/?locale=en_US",
-   "posted": "2026-12-03",
+   "posted": "2027-01-01",
    "source": "Career page",
    "fit": 32,
    "tags": [
